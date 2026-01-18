@@ -34,14 +34,19 @@
     color: #0078d4;
     list-style: none;
     padding: 10px;
+    align-items: center;
+    object-fit: cover;
 }
 
 .social-share img {
-    width: 30px;
+    width: 200px;
     height: 20px;
-    margin-right: 5px;
+    margin: 5px;
     list-style: none;
     padding: 10px;
+    align-items: center;
+    object-fit: cover;
+    content-visibility: auto;
 }
 
 .social-share ol li a{
@@ -52,9 +57,10 @@
 }
 
 .social-share ol li a img {
-    width: 20px;
-    height: 20px;
+    width: 200px;
+    height: 200px;
     margin-right: 5px;
+    align-items: center;
     
 }
 
@@ -153,16 +159,18 @@ nav {
     color: black;
 }
 
-.hero-section {
+/* .hero-section { */
+.body {
     background-image:
         linear-gradient(rgba(33, 33, 29, 0.196)),
         /* url('https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D'); */
         /* url('https://th.bing.com/th/id/OIP.5Buzp06G6XQJ13CPUl6nRwHaE8?w=137&h=108&c=7&qlt=90&bgcl=dcbfa7&r=0&o=6&dpr=1.5&pid=13.1'); */
+        /* <img src="/src/Assets/Dashboard-Background-Hero-FitApp-Image.png" alt="Background Image"> */
         url('/src/Assets/Dashboard-Background-Hero-FitApp-Image.png');
 
     background-size: cover;
     background-position: center;
-    height: 85vh;
+    height: 100vh;
     display: flex;
     gap: 20px;
     flex-direction: column;
@@ -197,6 +205,8 @@ section button {
     border: none;
     border-radius: 50px;
     cursor: pointer;
+    align-content: center;
+    align-items: center;
 }
 
 .menu-section {
@@ -257,6 +267,8 @@ section button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    align-items: center;
+    align-content: center;
 }
 
 .separated-content {
